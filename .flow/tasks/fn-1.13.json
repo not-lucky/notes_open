@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T05:53:19.957277Z",
   "created_at": "2026-01-18T02:08:56.035518Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "4a173a1e6e737dbe1f5fefe2b82ff6452c77dd45"
+    ],
+    "prs": [],
+    "tests": [
+      "find 12-searching -name '*.md' | wc -l"
+    ]
+  },
   "id": "fn-1.13",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.13.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 12-searching category (8 topics)",
-  "updated_at": "2026-01-18T02:11:58.342952Z"
+  "updated_at": "2026-01-18T06:02:04.298047Z"
 }

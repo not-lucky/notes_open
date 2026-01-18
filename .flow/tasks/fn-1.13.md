@@ -19,9 +19,18 @@ Create the 12-searching category with 8 topics:
 - [ ] When to use while left < right vs left <= right
 - [ ] Binary search on answer pattern explained
 ## Done summary
-TBD
+- Created 12-searching category folder with README and 8 topic files
+- Topics cover: linear search, binary search, binary search variants, binary search on answer, rotated array search, ternary search, exponential search, interpolation search
+- Each topic includes full 7-section template: overview, complexity, key concepts, implementation (Python), patterns, interview tips, and practice problems
 
+Why:
+- Searching is a fundamental algorithmic category essential for interview preparation
+- Binary search variants and patterns are among the most frequently tested topics
+
+Verification:
+- 9 markdown files created in 12-searching folder
+- All files follow consistent template structure
 ## Evidence
-- Commits:
-- Tests:
+- Commits: 4a173a1e6e737dbe1f5fefe2b82ff6452c77dd45
+- Tests: find 12-searching -name '*.md' | wc -l
 - PRs:
