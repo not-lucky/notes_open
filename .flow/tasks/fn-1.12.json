@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T05:32:34.625961Z",
   "created_at": "2026-01-18T02:08:55.956256Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "774696cce55e4125d344c0be2a1f58d631aaa5fb"
+    ],
+    "prs": [],
+    "tests": [
+      "ls 11-sorting/"
+    ]
+  },
   "id": "fn-1.12",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.12.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 11-sorting category (12 topics)",
-  "updated_at": "2026-01-18T02:11:58.187661Z"
+  "updated_at": "2026-01-18T05:48:44.394940Z"
 }
