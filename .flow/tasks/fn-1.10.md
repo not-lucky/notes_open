@@ -19,9 +19,19 @@ Create the 09-heaps category with 8 topics:
 - [ ] Two heaps pattern fully implemented
 - [ ] Time complexity for all operations clear
 ## Done summary
-TBD
+- Created 09-heaps category folder with README and 8 topic files
+- Each topic follows the 7-section template (Overview, Complexity, Key Concepts, Implementation, Patterns, Interview Tips, Practice Problems)
+- Topics cover: heap basics, min/max heaps, operations, heapify analysis, top-k, two heaps pattern, k-way merge
 
+Why:
+- Heaps are fundamental for priority queues and interview questions
+- Python heapq module fully documented including negation trick for max heap
+
+Verification:
+- find command shows 9 markdown files in 09-heaps/
+- Total markdown files now at 125
+- Internal links verified with grep
 ## Evidence
-- Commits:
-- Tests:
+- Commits: 8c81da000fcc1bf945a9d0ca7cca9cfee1b47a01
+- Tests: find . -name '*.md' | wc -l
 - PRs:

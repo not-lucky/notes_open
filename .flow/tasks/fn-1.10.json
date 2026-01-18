@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T04:52:41.012103Z",
   "created_at": "2026-01-18T02:08:55.793834Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "8c81da000fcc1bf945a9d0ca7cca9cfee1b47a01"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name '*.md' | wc -l"
+    ]
+  },
   "id": "fn-1.10",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.10.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 09-heaps category (8 topics)",
-  "updated_at": "2026-01-18T02:10:42.864278Z"
+  "updated_at": "2026-01-18T05:03:45.892057Z"
 }
