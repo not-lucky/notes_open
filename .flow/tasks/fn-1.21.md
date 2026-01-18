@@ -27,9 +27,19 @@ Create the 20-interview-patterns category with 15 topics:
 - [ ] Cross-references to detailed implementations
 - [ ] Pattern recognition guide comprehensive
 ## Done summary
-TBD
+- Created 20-interview-patterns category with README and 15 topic files
+- Topics cover: Two Pointers, Sliding Window, Fast/Slow Pointers, Merge Intervals, Cyclic Sort, In-Place Reversal, BFS, DFS, Two Heaps, Subsets, Modified Binary Search, Top K Elements, K-Way Merge, Topological Sort, and Pattern Recognition Guide
+- Each topic includes full implementation, common patterns, interview tips, corner cases, and practice problems
 
+Why:
+- Completes the Interview Patterns category per task specification
+- Pattern recognition guide helps identify which pattern to apply
+
+Verification:
+- find command shows 262 markdown files (200+ required)
+- All 16 files created in 20-interview-patterns directory
+- grep confirms internal cross-links working
 ## Evidence
-- Commits:
-- Tests:
+- Commits: f96c73f2562b0f930976b3c43605a715cdae8450
+- Tests: find . -name '*.md' | wc -l # 262 files
 - PRs:
