@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T03:32:57.054029Z",
   "created_at": "2026-01-18T02:08:55.462673Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "5f7a8cd31d887d93559e1f3860fe850143ef4062"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name '*.md' | wc -l"
+    ]
+  },
   "id": "fn-1.6",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.6.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 05-linked-lists category (10 topics)",
-  "updated_at": "2026-01-18T02:10:41.957890Z"
+  "updated_at": "2026-01-18T03:47:11.846122Z"
 }
