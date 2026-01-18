@@ -19,9 +19,22 @@ Create the 07-queues category with 8 topics:
 - [ ] Deque applications cover sliding window maximum
 - [ ] Cross-links to graphs (BFS) and trees (level order)
 ## Done summary
-TBD
+- Created 07-queues category with 8 comprehensive topics
+- Covered queue basics, implementations (array, linked list, circular), deque operations
+- Added priority queue intro with cross-links to heaps section
+- Documented monotonic queue for O(n) sliding window max/min
+- Included queue-using-stacks with amortized analysis explanation
+- Created BFS with queues covering level-order traversal, shortest path, and multi-source BFS
 
+Why:
+- Provides foundation for tree level-order traversal and graph BFS algorithms
+- Cross-links established to graphs (BFS), trees (level order), heaps, and stacks
+
+Verification:
+- 9 markdown files created in 07-queues/ (README + 8 topics)
+- All internal links use correct relative paths
+- Each topic follows 7-section template structure
 ## Evidence
-- Commits:
-- Tests:
+- Commits: 8201f2a1065d7e8fc243ed84c8b814a382f55ecb
+- Tests: find . -name '*.md' | wc -l, ls 07-queues/
 - PRs:

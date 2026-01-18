@@ -1,16 +1,26 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T04:12:36.612973Z",
   "created_at": "2026-01-18T02:08:55.635074Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "8201f2a1065d7e8fc243ed84c8b814a382f55ecb"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name '*.md' | wc -l",
+      "ls 07-queues/"
+    ]
+  },
   "id": "fn-1.8",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.8.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 07-queues category (8 topics)",
-  "updated_at": "2026-01-18T02:10:42.326429Z"
+  "updated_at": "2026-01-18T04:20:55.245010Z"
 }
