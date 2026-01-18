@@ -1,7 +1,7 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T08:32:54.070250Z",
   "created_at": "2026-01-18T02:08:56.767328Z",
   "depends_on": [
     "fn-1.2",
@@ -26,10 +26,20 @@
     "fn-1.21"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "2ef91017f91699e80134ed794bb743f46800c4f0"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name \"*.md\" | wc -l (262 files)",
+      "python3 syntax validation (4 files passed)"
+    ]
+  },
   "id": "fn-1.22",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.22.md",
-  "status": "todo",
+  "status": "done",
   "title": "Final validation and cross-link verification",
-  "updated_at": "2026-01-18T02:12:00.068305Z"
+  "updated_at": "2026-01-18T08:36:23.466228Z"
 }
