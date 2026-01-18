@@ -21,9 +21,19 @@ Create the 17-math-and-number-theory category with 10 topics:
 - [ ] Overflow handling in Python context
 - [ ] Common interview math tricks
 ## Done summary
-TBD
+- Created 17-math-and-number-theory category with README and 10 topic files
+- Topics cover: GCD/LCM, prime numbers, Sieve, modular arithmetic, combinatorics, factorial/trailing zeros, integer operations, random algorithms, geometry basics, number representation
+- All files follow 7-section template with implementations, patterns, interview tips
 
+Why:
+- Comprehensive math/number theory reference for technical interview preparation
+- Covers essential algorithmic patterns from Euclidean algorithm to reservoir sampling
+
+Verification:
+- Verified 11 files created in 17-math-and-number-theory directory
+- Total markdown files now 229+
+- Internal links checked for proper relative paths
 ## Evidence
-- Commits:
-- Tests:
+- Commits: 3fd9493d2f200386652433e8e949a6ea8da65963
+- Tests: find . -name "*.md" | wc -l
 - PRs:
