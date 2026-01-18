@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T06:33:09.992614Z",
   "created_at": "2026-01-18T02:08:56.193935Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "24af46eb6e9ec00920386b5051b9fcd997b09675"
+    ],
+    "prs": [],
+    "tests": [
+      "find -name *.md | wc -l"
+    ]
+  },
   "id": "fn-1.15",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.15.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 14-greedy category (8 topics)",
-  "updated_at": "2026-01-18T02:11:58.816955Z"
+  "updated_at": "2026-01-18T06:43:13.512103Z"
 }

@@ -19,9 +19,17 @@ Create the 14-greedy category with 8 topics:
 - [ ] Comparison with DP alternatives
 - [ ] Common interview problems covered
 ## Done summary
-TBD
+- Created 14-greedy category with 9 files (README + 8 topics)
+- Topics cover: greedy introduction, activity selection, fractional knapsack, Huffman coding, jump game, gas station, task scheduler, interval partitioning
+- Each topic includes Python implementations with proofs of greedy correctness
 
+- Why: Greedy algorithms are fundamental interview topics that complement DP
+- Provides comparison between greedy and DP approaches
+
+- Verification: All files created with consistent 7-section template
+- Internal links verified working
+- Total markdown count: 200 files
 ## Evidence
-- Commits:
-- Tests:
+- Commits: 24af46eb6e9ec00920386b5051b9fcd997b09675
+- Tests: find -name *.md | wc -l
 - PRs:
