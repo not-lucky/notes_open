@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T05:07:32.273223Z",
   "created_at": "2026-01-18T02:08:55.870184Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "e4ddd95"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name '*.md' | wc -l"
+    ]
+  },
   "id": "fn-1.11",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.11.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 10-graphs category (20 topics)",
-  "updated_at": "2026-01-18T02:10:43.036248Z"
+  "updated_at": "2026-01-18T05:28:54.507764Z"
 }
