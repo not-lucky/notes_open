@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T04:26:08.096891Z",
   "created_at": "2026-01-18T02:08:55.712842Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "4396d5ebd273b9847e9e88b8d3a8c50a7da21ec6"
+    ],
+    "prs": [],
+    "tests": [
+      "find 08-trees/ -name '*.md' | wc -l"
+    ]
+  },
   "id": "fn-1.9",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.9.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 08-trees category (20 topics)",
-  "updated_at": "2026-01-18T02:10:42.697700Z"
+  "updated_at": "2026-01-18T04:47:16.018238Z"
 }

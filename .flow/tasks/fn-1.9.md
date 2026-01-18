@@ -32,9 +32,18 @@ Create the 08-trees category with 20 topics:
 - [ ] AVL rotations explained with diagrams
 - [ ] 20 complete topic files
 ## Done summary
-TBD
+- Created 08-trees category with 20 detailed topic files plus README
+- Topics include: tree basics, all traversals, BST, tree construction, LCA, depth/height, path problems, subtrees, balanced trees, AVL, Red-Black, serialization, views, Morris traversal, and flattening
+- Each topic has Python implementations with both recursive and iterative approaches
 
+Why:
+- This category is a fundamental prerequisite for heaps, graphs, and tries
+- Trees appear in 20-30% of coding interviews
+
+Verification:
+- 21 markdown files created (20 topics + README)
+- All topics follow the 7-section template structure
 ## Evidence
-- Commits:
-- Tests:
+- Commits: 4396d5ebd273b9847e9e88b8d3a8c50a7da21ec6
+- Tests: find 08-trees/ -name '*.md' | wc -l
 - PRs:
