@@ -19,9 +19,18 @@ Create the 15-backtracking category with 8 topics:
 - [ ] Pruning strategies explained
 - [ ] Time complexity analysis for each
 ## Done summary
-TBD
+- Created 15-backtracking folder with 9 markdown files
+- Added backtracking intro with template, state space tree, pruning strategies
+- Added permutations with used-array and swap methods, duplicate handling
+- Added combinations with start-index technique and combination sum variants
+- Added subsets with iterative and bitmask approaches
+- Added N-Queens with constraint sets and bitmask optimization
+- Added Sudoku solver with MRV heuristic and constraint propagation
+- Added word search with Trie integration for multiple words
+- Added palindrome partitioning with DP preprocessing
 
+Verification: All 8 topic files + README created following TEMPLATE.md structure
 ## Evidence
-- Commits:
-- Tests:
+- Commits: 8ef880c673a93aca3e07cc1ccbde0af339c83345
+- Tests: ls 15-backtracking/
 - PRs:

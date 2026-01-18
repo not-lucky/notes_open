@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T06:48:39.414102Z",
   "created_at": "2026-01-18T02:08:56.272652Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "8ef880c673a93aca3e07cc1ccbde0af339c83345"
+    ],
+    "prs": [],
+    "tests": [
+      "ls 15-backtracking/"
+    ]
+  },
   "id": "fn-1.16",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.16.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 15-backtracking category (8 topics)",
-  "updated_at": "2026-01-18T02:11:58.974266Z"
+  "updated_at": "2026-01-18T06:58:35.354988Z"
 }
