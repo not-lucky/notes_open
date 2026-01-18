@@ -1,16 +1,26 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T03:17:36.167666Z",
   "created_at": "2026-01-18T02:08:55.380328Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "b2f6c10dabee6d655c93fc24145c9e0901d2663b"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name *.md | wc -l",
+      "ls 04-hashing/"
+    ]
+  },
   "id": "fn-1.5",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.5.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 04-hashing category (8 topics)",
-  "updated_at": "2026-01-18T02:10:41.611291Z"
+  "updated_at": "2026-01-18T03:29:31.951676Z"
 }

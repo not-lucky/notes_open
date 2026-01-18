@@ -19,9 +19,25 @@ Create the 04-hashing category with 8 topics:
 - [ ] Hash table implementation includes resize logic
 - [ ] Links to arrays and strings where applicable
 ## Done summary
-TBD
+## What Changed
+- Created 04-hashing category folder with README.md
+- Created 8 topic files covering hash fundamentals to advanced problems
+- All topics follow 7-section template with Python implementations
 
+## Why
+- Fulfills task fn-1.5 acceptance criteria
+- Provides comprehensive hashing coverage for DSA interview prep
+- Includes hash table implementation with resize logic as required
+
+## Verification
+- All 8 topic files created with detailed content
+- Links checked for correct relative paths
+- Files follow kebab-case naming convention
+
+## Follow-ups
+- Cross-reference from main README already exists
+- May add more practice problem links in future
 ## Evidence
-- Commits:
-- Tests:
+- Commits: b2f6c10dabee6d655c93fc24145c9e0901d2663b
+- Tests: find . -name *.md | wc -l, ls 04-hashing/
 - PRs:
