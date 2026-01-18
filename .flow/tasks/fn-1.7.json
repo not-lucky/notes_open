@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T03:50:59.067478Z",
   "created_at": "2026-01-18T02:08:55.549259Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "d97fcc6a25ef9697141f3af608920b72284bcf2d"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name '*.md' | wc -l"
+    ]
+  },
   "id": "fn-1.7",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.7.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 06-stacks category (8 topics)",
-  "updated_at": "2026-01-18T02:10:42.121793Z"
+  "updated_at": "2026-01-18T04:02:47.706612Z"
 }

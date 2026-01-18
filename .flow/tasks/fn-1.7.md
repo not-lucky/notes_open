@@ -19,9 +19,19 @@ Create the 06-stacks category with 8 topics:
 - [ ] Expression evaluation covers operator precedence
 - [ ] Links to recursion and tree traversals
 ## Done summary
-TBD
+- Created 06-stacks directory with README.md and 8 comprehensive topic files
+- Each topic follows the 7-section template with Python implementations
+- Covered: stack basics, implementation, balanced parentheses, monotonic stack, expression evaluation, stack sorting, min stack, and stack applications
 
+Why:
+- Stacks are fundamental for understanding recursion, parsing, and DFS traversals
+- Monotonic stack patterns are high-frequency interview topics
+
+Verification:
+- All 9 markdown files created (README + 8 topics)
+- Internal cross-links verified between topics
+- Python code examples included with proper documentation
 ## Evidence
-- Commits:
-- Tests:
+- Commits: d97fcc6a25ef9697141f3af608920b72284bcf2d
+- Tests: find . -name '*.md' | wc -l
 - PRs:
