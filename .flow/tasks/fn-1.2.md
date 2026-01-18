@@ -24,9 +24,20 @@ Create the 01-fundamentals category with 4 topics covering DSA basics:
 - [ ] Complexity tables are properly formatted
 - [ ] Practice problems reference LeetCode problem numbers
 ## Done summary
-TBD
+- Created 01-fundamentals/ folder with README.md and 4 topic files
+- Each topic follows TEMPLATE.md 7-section structure with Python code examples
+- Topics cover Big-O notation, time complexity, space complexity, and recursion basics
+- All files include complexity tables, interview tips, practice problems, and cross-links
 
+Why:
+- Establishes foundation for all other DSA topics
+- Provides essential complexity analysis knowledge for interviews
+
+Verification:
+- Verified 5 markdown files in 01-fundamentals/
+- All internal links properly formatted
+- Python code examples included in each topic
 ## Evidence
-- Commits:
-- Tests:
+- Commits: b8949445e6aaca9e9cb93dc9afcfe428b3175814
+- Tests: find 01-fundamentals -name *.md | wc -l = 5
 - PRs:

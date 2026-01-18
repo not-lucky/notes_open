@@ -1,16 +1,25 @@
 {
-  "assignee": null,
+  "assignee": "ayushrwt801@gmail.com",
   "claim_note": "",
-  "claimed_at": null,
+  "claimed_at": "2026-01-18T02:26:48.420106Z",
   "created_at": "2026-01-18T02:08:55.138919Z",
   "depends_on": [
     "fn-1.1"
   ],
   "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "b8949445e6aaca9e9cb93dc9afcfe428b3175814"
+    ],
+    "prs": [],
+    "tests": [
+      "find 01-fundamentals -name *.md | wc -l = 5"
+    ]
+  },
   "id": "fn-1.2",
   "priority": null,
   "spec_path": ".flow/tasks/fn-1.2.md",
-  "status": "todo",
+  "status": "done",
   "title": "Create 01-fundamentals category (4 topics)",
-  "updated_at": "2026-01-18T02:09:32.122559Z"
+  "updated_at": "2026-01-18T02:33:16.501427Z"
 }
