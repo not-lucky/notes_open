@@ -1,0 +1,16 @@
+{
+  "assignee": null,
+  "claim_note": "",
+  "claimed_at": null,
+  "created_at": "2026-01-18T02:08:56.680242Z",
+  "depends_on": [
+    "fn-1.1"
+  ],
+  "epic": "fn-1",
+  "id": "fn-1.21",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-1.21.md",
+  "status": "todo",
+  "title": "Create 20-interview-patterns category (15 topics)",
+  "updated_at": "2026-01-18T02:11:59.908338Z"
+}

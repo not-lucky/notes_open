@@ -1,0 +1,23 @@
+{
+  "assignee": "ayushrwt801@gmail.com",
+  "claim_note": "",
+  "claimed_at": "2026-01-18T02:19:47.614461Z",
+  "created_at": "2026-01-18T02:08:55.042539Z",
+  "depends_on": [],
+  "epic": "fn-1",
+  "evidence": {
+    "commits": [
+      "a0c449753d9214147979a67876e71becd27d55e5"
+    ],
+    "prs": [],
+    "tests": [
+      "find . -name \"*.md\" | wc -l"
+    ]
+  },
+  "id": "fn-1.1",
+  "priority": null,
+  "spec_path": ".flow/tasks/fn-1.1.md",
+  "status": "done",
+  "title": "Create main README and TEMPLATE files",
+  "updated_at": "2026-01-18T02:22:24.232915Z"
+}
